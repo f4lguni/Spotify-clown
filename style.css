@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: white;
+}
+
+nav {
+  /* background-color: #1db954; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  position: fixed;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.brand img {
+  width: 40px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.container {
+  /* width: 500px; */
+  height: 500px;
+  padding: 120px;
+  display: flex;
+  overflow-y: auto;
+}
+
+.container .background img {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  opacity: 0.4;
+}
+
+.songItemContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.songItem {
+  background-color: #181818;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  transition: background 0.3s ease;
+}
+
+.songItem:hover {
+  background-color: #282828;
+}
+
+.songItem img {
+  width: 50px;
+  border-radius: 5px;
+}
+
+.songItem span {
+  flex: 1;
+  margin-left: 15px;
+}
+
+.songlistplay i {
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.bottom {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0;
+}
+
+#myProgressBar {
+  width: 80%;
+  cursor: pointer;
+}
+
+.icons {
+  margin: 10px;
+  font-size: 22px;
+}
+
+.icons i {
+  margin: 0 15px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.icons i:hover {
+  color: #1db954;
+}
+
+.songInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#gif {
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.playing #gif {
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .songItem {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .songItem img {
+    width: 70px;
+  }
+
+  .songItem span {
+    margin: 5px 0;
+  }
+
+  #myProgressBar {
+    width: 90%;
+  }
+}
